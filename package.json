@@ -1,0 +1,12 @@
+{
+  "name": "gautham-blog",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@mdit/plugin-katex": "^1.2.1",
+    "markdown-it": "^15.2.2",
+    "prismjs": "^1.30.0"
+  }
+}
