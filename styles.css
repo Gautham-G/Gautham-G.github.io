@@ -91,23 +91,6 @@ header {
   height: 20px;
 }
 
-/* Navigation */
-nav {
-  margin-top: var(--space-sm);
-}
-
-nav a {
-  color: var(--text-secondary);
-  text-decoration: none;
-  font-size: 0.9rem;
-  margin-right: var(--space-md);
-  transition: color 0.2s ease;
-}
-
-nav a:hover {
-  color: var(--accent);
-}
-
 /* Main content */
 main {
   padding-bottom: var(--space-xl);
@@ -215,6 +198,7 @@ main {
   padding: var(--space-md);
   border-radius: var(--border-radius);
   overflow-x: auto;
+  max-width: 100%;
   margin: var(--space-md) 0;
 }
 
@@ -262,12 +246,6 @@ footer {
 footer p {
   color: var(--text-tertiary);
   font-size: 0.85rem;
-}
-
-/* Loading state */
-.loading {
-  color: var(--text-tertiary);
-  font-style: italic;
 }
 
 /* Code syntax highlighting overrides */
